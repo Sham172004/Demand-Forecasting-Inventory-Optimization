@@ -1,0 +1,23 @@
+# Raw Data
+data/raw/
+
+# Large Files
+train.csv
+test.csv
+sample_submission.csv
+train_sample.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+.env
+
+# OS Files
+.DS_Store
+Thumbs.db
